@@ -1,0 +1,20 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="LAA off" />
+    <BuildType Name="LAA on" />
+    <BuildType Name="Release" />
+    <BuildType Name="x86" />
+    <Platform Name="Win32" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Minneslabb/Minneslabb.vcxproj" Id="c80a4beb-e980-4f58-96c9-5e877bb95964">
+    <BuildType Solution="x86|*" Project="Release" />
+    <Platform Solution="*|x86" Project="x64" />
+    <Platform Solution="Debug|Win32" Project="x64" />
+    <Platform Solution="Release|Win32" Project="x64" />
+    <Platform Solution="x86|Win32" Project="x64" />
+    <Build Solution="x86|*" Project="false" />
+  </Project>
+</Solution>
